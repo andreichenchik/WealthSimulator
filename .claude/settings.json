@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": ["mcp__ide__getDiagnostics"]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/pre-commit-validation.sh",
+            "prompt": "full log file: .claude/hooks/pre-commit-validation/validation.log",
+            "timeout": 300
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "make format"
+          },
+          {
+            "type": "command",
+            "command": "make strict-lint"
+          }
+        ]
+      }
+    ]
+  },
+  "enabledPlugins": {
+    "swift-lsp@claude-plugins-official": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "configurations" : [
+    {
+      "id" : "DD9B36C7-42BD-4AB9-A52B-DD1D77E3524A",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "diagnosticCollectionPolicy" : "Never"
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:WealthSimulator.xcodeproj",
+        "identifier" : "752B1B232F0B22800042EBFF",
+        "name" : "WealthSimulatorTests"
+      }
+    }
+  ],
+  "version" : 1
+}
